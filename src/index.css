@@ -1,0 +1,322 @@
+@import url("https://fonts.googleapis.com/css?family=Ubuntu");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  margin: 0;
+  font-family: "Ubuntu", sans-serif;
+  line-height: 180%;
+  color: #666;
+  scroll-behavior: smooth;
+}
+
+h1,
+h3 {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  padding: 10px 60px;
+  transition: 0.5s;
+  z-index: 5;
+  opacity: 1;
+}
+
+nav.black {
+  background: rgba(0, 0, 0, 0.8);
+  height: 80px;
+  padding: 10px 50px;
+}
+
+nav .logo {
+  float: left;
+}
+
+nav .icon {
+  display: none;
+  background: transparent;
+  border: 0;
+}
+
+nav .logo img {
+  height: 70px;
+  width: 210px;
+  transition: 0.5s;
+}
+
+nav.black .logo img {
+  height: 60px;
+}
+
+nav ul {
+  float: right;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav ul li {
+  list-style: none;
+  margin-top: 25px;
+  font-size: 18px;
+  color: white;
+  padding: 5px 15px;
+  transition: 1s;
+  text-shadow: 0 0 10px #000;
+}
+
+nav ul li a {
+  font-size: 18px;
+  color: white;
+  padding: 5px 15px;
+  text-decoration: none;
+  transition: 1s;
+  text-shadow: 0 0 10px #000;
+}
+
+nav.black ul li a,
+nav.black ul li {
+  color: #fff;
+  line-height: 20px;
+}
+
+nav ul li a.active,
+nav ul li a:hover,
+nav ul li.active,
+nav ul li:hover {
+  color: orange;
+}
+
+.parallax1 {
+  background: url("/images/lines-of-code.jpg");
+  min-height: 100vh;
+}
+
+.parallax2 {
+  background: url("/images/system.jpg");
+  min-height: 60vh;
+}
+
+.parallax3 {
+  background: url("/images/laptop.jpeg");
+  min-height: 40vh;
+}
+
+.parallax4 {
+  background: url("/images/web.jpg");
+  min-height: 60vh;
+}
+
+.parallax1,
+.parallax2,
+.parallax3,
+.parallax4,
+.parallax6 {
+  text-align: center;
+  position: relative;
+  opacity: 0.9;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.heading {
+  position: absolute;
+  color: #fff;
+  font-size: 550%;
+  top: 38%;
+  width: 100%;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  text-shadow: 0 0 10px #000;
+}
+
+.heading2 {
+  position: absolute;
+  color: #fff;
+  font-size: 150%;
+  top: 60%;
+  width: 100%;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  text-shadow: 0 0 10px #000;
+}
+
+.heading-sm,
+.heading-sm-p3 {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  color: #fff;
+  font-size: 250%;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  text-shadow: 0 0 10px #000;
+}
+
+section {
+  overflow: auto;
+  padding: 50px 80px;
+}
+
+#projectsec .card {
+  height: 100%;
+}
+
+.card .img {
+  height: 200px;
+}
+
+.card .img img {
+  width: 100%;
+  height: 100%;
+}
+
+.dark {
+  overflow: auto;
+  padding: 50px 80px;
+  background-color: #323232;
+  color: #f2f2f2;
+}
+
+.techskills img {
+  height: 100px;
+  width: 100px;
+}
+
+.techskills p {
+  font-weight: bold;
+}
+
+.history .card {
+  text-align: center;
+  background-color: #cccccc46;
+}
+
+.history .card:hover {
+  background-color: #ccccccbf;
+  border: 0;
+}
+
+.contact {
+  color: white;
+  font-size: large;
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 10px 20px;
+  }
+
+  nav .logo img {
+    height: 60px;
+    width: 150px;
+  }
+
+  nav .icon {
+    display: block;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    transition: 1s;
+    text-shadow: 0 0 10px #000;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+
+  nav ul.showing {
+    display: flex;
+  }
+
+  nav ul li {
+    margin: 15px 0;
+    text-align: center;
+  }
+
+  section {
+    overflow: auto;
+    padding: 50px 15px;
+  }
+}
+
+@media (max-width: 900px) {
+  nav ul li {
+    font-size: 12px;
+  }
+
+  .heading {
+    font-size: 250%;
+  }
+
+  .heading-sm-p3 {
+    top: 40%;
+    font-size: 180%;
+  }
+
+  #projectsec .card {
+    margin-top: 15px;
+    height: 27rem;
+  }
+
+  .history .col-sm-12 {
+    margin: 7%;
+  }
+}
+
+@media (max-width: 600px) {
+  .heading {
+    font-size: 250%;
+  }
+
+  .heading-sm {
+    font-size: 180%;
+  }
+
+  .heading-sm-p3 {
+    top: 30%;
+    font-size: 180%;
+  }
+
+  nav ul li {
+    font-size: 8px;
+  }
+
+  .contact div.container-fluid {
+    width: 100%;
+  }
+
+  .skill_div .col-sm-12 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .history .col-sm-12 {
+    margin: 0%;
+  }
+}
