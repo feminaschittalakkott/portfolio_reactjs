@@ -247,7 +247,7 @@ engagement.
           <div className="d-flex justify-content-center">
             <div className="row">
               <div className="col-sm-12 col-md-4 mb-3">
-                <div className="card p-3 shadow" style={{ width: "20rem", height: "15rem" }}>
+                <div className="card p-3 shadow">
                   <h3>Shivas Infotech</h3>
                   <div className="card-body">
                     <h5 className="card-title">Web Developer</h5>
@@ -259,7 +259,7 @@ engagement.
               </div>
 
               <div className="col-sm-12 col-md-4 mb-3">
-                <div className="card p-3 shadow" style={{ width: "20rem", height: "15rem" }}>
+                <div className="card p-3 shadow">
                   <h3>Beshir Adi Consultancy</h3>
                   <div className="card-body">
                     <h5 className="card-title">Junior PHP Developer</h5>
@@ -271,7 +271,7 @@ engagement.
               </div>
 
               <div className="col-sm-12 col-md-4">
-                <div className="card p-3 shadow" style={{ width: "20rem", height: "18rem" }}>
+                <div className="card p-3 shadow">
                   <h3>MBG Corporate Services</h3>
                   <div className="card-body">
                     <h5 className="card-title">Web Developer</h5>

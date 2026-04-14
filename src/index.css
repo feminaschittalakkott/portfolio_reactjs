@@ -206,6 +206,8 @@ section {
 
 .history .card {
   text-align: center;
+  width: 320px;
+  height: 285px;
   background-color: #cccccc46;
 }
 
