@@ -247,9 +247,9 @@ engagement.
           <div className="d-flex justify-content-center">
             <div className="row">
               <div className="col-sm-12 col-md-4 mb-3">
-                <div className="card p-3 shadow">
-                  <h3>Shivas Infotech</h3>
+                <div className="card p-2 shadow">
                   <div className="card-body">
+                  <h3>Shivas Infotech</h3>
                     <h5 className="card-title">Web Developer</h5>
                     <p className="card-text">
                       Technologies Used: <b>HTML, CSS, Bootstrap, JavaScript, JQuery, Ajax, PHP, MySQL</b>
@@ -259,9 +259,9 @@ engagement.
               </div>
 
               <div className="col-sm-12 col-md-4 mb-3">
-                <div className="card p-3 shadow">
-                  <h3>Beshir Adi Consultancy</h3>
+                <div className="card p-2 shadow">
                   <div className="card-body">
+                  <h3>Beshir Adi Consultancy</h3>
                     <h5 className="card-title">Junior PHP Developer</h5>
                     <p className="card-text">
                       Technologies Used: <b>HTML5, CSS3, Bootstrap5, JavaScript, JQuery, Ajax, PHP, MySQL, GitHub</b>
@@ -271,9 +271,9 @@ engagement.
               </div>
 
               <div className="col-sm-12 col-md-4">
-                <div className="card p-3 shadow">
-                  <h3>MBG Corporate Services</h3>
+                <div className="card p-2 shadow">
                   <div className="card-body">
+                  <h3>MBG Corporate Services</h3>
                     <h5 className="card-title">Web Developer</h5>
                     <p className="card-text">
                       Technologies Used: <b>WordPress, HTML5, CSS3, Bootstrap5, JavaScript, JQuery, Ajax, PHP, MySQL, GitHub, </b>

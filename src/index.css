@@ -12,7 +12,7 @@ html {
   margin: 0;
   font-family: "Ubuntu", sans-serif;
   line-height: 180%;
-  color: #666;
+  color: #000;
   scroll-behavior: smooth;
 }
 
@@ -118,7 +118,7 @@ nav ul li:hover {
 }
 
 .parallax4 {
-  background: url("/images/web.jpg");
+  background: url("/images/laptop-with-glowing-screen.jpg");
   min-height: 60vh;
 }
 
@@ -179,6 +179,18 @@ section {
   height: 100%;
 }
 
+#projectsec .card h5 {
+  color: #000;
+  font-size: large;
+  font-weight: 700;
+}
+
+#projectsec .card p {
+  color: #000;
+  font-size: small;
+  line-height: 18px;
+}
+
 .card .img {
   height: 200px;
 }
@@ -204,16 +216,67 @@ section {
   font-weight: bold;
 }
 
-.history .card {
-  text-align: center;
-  width: 320px;
-  height: 285px;
-  background-color: #cccccc46;
+/* Section background */
+.history {
+  padding: 70px 0;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
 }
 
+/* Card styling */
+.history .card {
+  border: none;
+  border-radius: 18px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover animation */
 .history .card:hover {
-  background-color: #ccccccbf;
-  border: 0;
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Title (company name) */
+.history .card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+/* Role styling */
+.history .card-title {
+  display: inline-block;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #6a11cb, #2575fc);
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.history .card-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Bold tech text */
+.history .card-text b {
+  color: #333;
+  font-weight: 500;
+}
+
+/* Responsive spacing tweak */
+@media (max-width: 768px) {
+  .history {
+    padding: 40px 10px;
+  }
 }
 
 .contact {
